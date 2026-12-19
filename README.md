@@ -57,4 +57,4 @@ Power BI Desktop, Power Query, DAX
 
 ## My role
 
-Team project. I worked on the analytical questions, data preparation and dashboards.
+Team project. I worked on the data preparation in Power Query and built the Power BI dashboards.
