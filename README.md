@@ -49,7 +49,26 @@ Team project for MIS 473 Business Intelligence, King Abdulaziz University, Sprin
 
 ## Dashboards
 
-Two Power BI dashboards, one per audience. Screenshots: _to be added_.
+[Open the live dashboards in Power BI](https://app.powerbi.com/view?r=eyJrIjoiMDRkMTBhNzAtNTczNS00YmM4LWFhZTUtMThkNmI5MTQ1NmQ0IiwidCI6IjJkMzE5NGUzLTE2NTQtNDZiZC1iYWUyLWFkMzdiYTExYjBhZSIsImMiOjl9)
+
+### AI users dashboard
+
+Average trust score, fact-checking rate and checking methods, with trust compared against decision importance, AI familiarity, hedging words and decision risk.
+
+![AI users dashboard](docs/dashboard-ai-users.png)
+
+### AI developers dashboard
+
+Answer accuracy and AI confidence KPIs, accuracy by model and question type, the effect of citations and hedging words on trust, and accuracy against verification time per model. Filters by AI model and age group.
+
+![AI developers dashboard](docs/dashboard-ai-developers.png)
+
+### Key findings
+
+- Average trust score is 7.9 out of 10, and 62.8% of users fact-checked the answer.
+- Answers with cited sources scored higher trust (8.3) than answers without (7.5).
+- Trust falls as decisions get more critical, and first-time AI users trust answers more than experts do.
+- Accuracy is highest for math and coding questions (about 85 to 90%) and lowest for opinion questions (39%).
 
 ## Tools
 
