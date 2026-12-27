@@ -4,6 +4,8 @@ How much do people trust AI answers, and when do they check them? This Power BI 
 
 Team project for MIS 473 Business Intelligence, King Abdulaziz University, Spring 2026.
 
+**[Open the live Power BI report](https://app.powerbi.com/view?r=eyJrIjoiMDRkMTBhNzAtNTczNS00YmM4LWFhZTUtMThkNmI5MTQ1NmQ0IiwidCI6IjJkMzE5NGUzLTE2NTQtNDZiZC1iYWUyLWFkMzdiYTExYjBhZSIsImMiOjl9)**
+
 ## Data
 
 [Human Trust Levels in AI Systems](https://www.kaggle.com/datasets/shaistashahid/human-trust-levels-in-ai-systems) (Kaggle). About 1,000 rows and 23 columns. Each row is one interaction: the AI model and question type, features of the answer (confidence, citations, hedging words, disclaimers, detail level), the user's profile (age, education, digital literacy, AI familiarity) and the outcome (trust score, fact-checking, verification time, answer accuracy, skepticism).
